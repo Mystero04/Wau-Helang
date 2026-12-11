@@ -1,0 +1,8 @@
+{
+  "name": "Remix Wira — Wau Helang Cultural \u0026 Flight Consultant",
+  "description": "Voice-first cultural and expert guide to Wau Helang, the traditional Malaysian eagle kite, covering heritage, anatomy, crafting, flight troubleshooting, and kite recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
